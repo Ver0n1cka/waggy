@@ -1,0 +1,17 @@
+
+@import "../mixins.scss";
+.cont{
+    background: #F9F3EC;
+
+    .container{
+        @include width;
+        
+.client{
+    width: 100%;
+    @include flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+}
+    }
+}

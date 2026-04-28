@@ -1,0 +1,9 @@
+@mixin width{
+    width: 60%;
+    margin: auto;
+    text-align: center;
+}
+
+@mixin flex{
+    display: flex;
+}

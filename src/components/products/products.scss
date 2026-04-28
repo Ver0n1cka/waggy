@@ -1,0 +1,86 @@
+
+@import "../mixins.scss";
+
+
+.flex{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+.products{
+    @include width;
+
+        &__catalog{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            margin-bottom: 30px;
+            gap: 10px;
+            &-card{
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                .img-cont img{
+                    width: auto;
+                    height: 100%;
+                    object-fit: cover;
+                }
+
+                &-button{
+                    padding: 20px 32px;
+                    border-radius: 5px;
+                    border: 2px #000 solid;
+                    font-size: 17px;
+                    text-transform: uppercase;
+                    &-fav{
+                        
+                        height: fit-content;
+                        padding: 15px;
+                        border-radius: 5px;
+                        border: 2px #000 solid;
+                    }
+                }
+            }
+        }
+
+        &__top{
+                text-transform: uppercase;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            margin-bottom: 30px;
+                @include flex;
+                justify-content: space-between;
+            &__filtr{
+                @include flex;
+                gap: 20px;
+            label{
+                border-bottom: 1px solid #D9D9D8;
+                text-transform: uppercase;
+                height: fit-content;
+                input{
+                    display: none;
+                }
+            }
+            .actInp{        
+                border-bottom: 2px solid #DEAD6F;
+            }
+            }
+        }
+
+    margin: 10vh auto;
+}
+
+
+.img-cont{
+    width: 100%;
+    height: 10vw;
+    border-radius: 15px;
+    background: #EEEBE5;
+
+    img{
+        width: 7vw;
+        height: 7vw;
+    }
+}

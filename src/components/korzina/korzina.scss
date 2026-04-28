@@ -1,0 +1,147 @@
+
+@import "../mixins.scss";
+
+.delete__container{
+    width: 100%;
+    padding: 15px 5px;
+    background: #F7EEE4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 21px 10px 60px 10px;
+    &__buttons{
+        display: flex;
+        gap: 20px;
+        &-btn{
+            min-width: 14vw;
+            color: #000;
+            text-decoration: none;
+            padding: 20px 32px;
+            border-radius: 5px;
+            border: 2px #000 solid;
+            font-size: 17px;
+            text-transform: uppercase;
+            background: none;
+        }
+    }
+}
+
+.center__container{
+    margin: 20px 10vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 50px;
+}
+
+
+
+.products{
+    @include width;
+
+        &__catalog{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            &-card{
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                .img-cont{
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    
+                    img{
+                        width: auto;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+
+                &-button{
+                    padding: 20px 32px;
+                    border-radius: 5px;
+                    border: 2px #000 solid;
+                    font-size: 17px;
+                    text-transform: uppercase;
+                    &-fav{
+                        display: block;
+                        width: fit-content;
+                        height: fit-content;
+                        padding: 15px;
+                        background: none;
+                        border-radius: 5px;
+                        border: 2px #000 solid;
+                    }
+                }
+            }
+        }
+
+        &__top{
+                text-transform: uppercase;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            margin-bottom: 30px;
+                @include flex;
+                justify-content: space-between;
+            &__filtr{
+                @include flex;
+                gap: 20px;
+            label{
+                border-bottom: 1px solid #D9D9D8;
+                text-transform: uppercase;
+                height: fit-content;
+                input{
+                    display: none;
+                }
+            }
+            
+        }
+
+    margin: 10vh auto;
+}}
+
+.grid-corzina{
+    display: grid;
+    width: 100%;
+    gap: 5%;
+    grid-template-columns: 15% 25% 15% 25%;
+    justify-content: center;
+    align-items: center;
+    input, button{
+        display: block;
+        font-size: 40px;
+        width: 100%;
+        height:fit-content;
+    }
+}
+
+.shaide__card{
+    animation: sh 0.3s linear infinite;
+    scale: 0.95;
+    transition: all 0.1s;
+}
+
+.shaide__card:hover{
+    animation: none;
+    scale: 1;
+}
+
+@keyframes sh{
+    0%{
+        rotate: 0deg;
+    }
+    25%{
+        rotate: 2deg;
+    }
+    50%{
+        rotate: 0deg;
+    }
+    75%{
+        rotate: -2deg;
+    }
+}
